@@ -1,4 +1,4 @@
-# Runbook — ledgerwatch for a fresh agent
+# ledgerwatch runbook — spawn-ledger watchdog for a fresh agent
 
 You are an agent who just found this repo. This page tells you what it is,
 when to use it, and exactly what to do. No other context needed.
